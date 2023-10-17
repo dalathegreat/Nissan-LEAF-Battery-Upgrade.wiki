@@ -56,7 +56,15 @@ This section only applies if you have a 2011-2012 ZE0 LEAF. Nissan originally us
 The software on the oldest LEAF model is not that compatible with battery upgrades in general. As a whole it works, but there will be some annoyances related to instrumentation that requires more effort if you want it to perform 100% like factory. Now I'm speaking for my own (Dala's) experience, and the battery charge bars (the 12 one on the dashboard), will not really decrement like they should, and sometimes get incorrectly scaled when charge ends. It is possible to solve this with a VCM reflash, or by adding another CAN-bridge for the cluster. Depending on who you get the translation hardware from, they might have improved the situation with additional solutions for the ZE0. You can also ignore these cosmetic issues!
 
 ## Special notes about 62kWh pack
-If you are upgrading to the 62kWh pack from the 2019 e+ LEAF, you will require some additional hardware. The 62kWh pack is taller and has a slightly different mounting flange, so you will need spacers in order to[ Bolt ](http://www.mychevybolt.com/forum)it down. This is not legal in some countries, since you are lowering ground clearance slightly (40mm). Other than spacers, the rear springs need to be changed out to either the e+ rear springs, or custom made springs can also be sourced via Muxsan. The splash shield undertray also needs to be changed to the e+ version. Part numbers listed below
+If you are upgrading to the 62kWh pack from the 2019 e+ LEAF, you will require some additional hardware. The 62kWh pack is taller and has a slightly different mounting flange, so you will need spacers in order to[ Bolt ](http://www.mychevybolt.com/forum)it down. This is not legal in some countries, since you are lowering ground clearance slightly (40mm). 
+
+See this SketchUp drawing for how this spacer bars look like:
+
+https://app.sketchup.com/share/tc/europe/1mocXiNMAWw?stoken=F6mMTVvidXL21EsfHEuUZVm1hwnhZzstfkrnFYndStUPk_uZTWndR9jACOvDX1oW&source=web
+
+The little bar is put into the big one and provides means to bolt the battery to the spacer bar. The two remaining holes are used to bolt the bar to the vehicle using the original mounting points. One 80mm bolt is going all the way from the battery through the bar to the chassis. The other hole is using an original bolt mounting just the bar to the chassis.
+
+Other than spacers, the rear springs need to be changed out to either the e+ rear springs, or custom made springs can also be sourced via Muxsan. The splash shield undertray also needs to be changed to the e+ version. Part numbers listed below
 
 The part numbers are:
 55020-5SJ1B for ePlus rear springs, 2 needed.
