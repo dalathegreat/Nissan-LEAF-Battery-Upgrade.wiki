@@ -45,12 +45,19 @@ If you are upgrading your 2013+ AZE0/ZE1/e-NV200 vehicle, you will only require 
 ## What is a CAN-brige?
 A CAN-bridge (also known as CAN-gateway/translator) is translating the newer style battery communication into an older format the the older vehicle can understand. It is absolutely mandatory for safe operation and charging of the vehicle. 
 
+### Getting the CAN-bridge
+This guide focuses on the 2-port since it is the easiest to source at the moment. Here is the purchase link:
+
+|  Bridge version |  Purchase link |
+| :--------: | :---------: |
+| 2-port budget | [AliExpress "MB CAN Filter 18 in 1](https://www.aliexpress.com/item/1005003112723581.html?)   |
+
 ## What is a B24 adapter?
 This section only applies if you have a 2011-2012 ZE0 LEAF. Nissan originally used a 22-pin connector on the battery for these vehicles, and starting from 2013+ they switched to using a 36-pin connector. The amount of pins are the same, it is only the physical connector that changed. If you are upgrading your ZE0 to the newer style, you have a few options on how to get the 36-pin plug.
 
-#1 The cheapest option: Is to take it from the same salvage car that you took the battery from. You can cut a short section of the harness and splice it in with your old car. Example wiring diagram available here: [https://github.com/dalathegreat/Nissan- ... umentation](https://github.com/dalathegreat/Nissan-Leaf-Battery-to-OBD2/tree/master/Documentation)
-#2 The easiest option: Is to order a premade 22-36-connector from a company (Muxsan, EVs Enhanced for example)
-#3 The DIY option: Is to order the Yazaki connector and re-pin your harness. Yazaki part number 7287-1065-30 for the 36-connector and the pins are 7116441708 . Purchase link for all (Aliexpress: https://nl.aliexpress.com/item/1005004180391674.html )
+1. The cheapest option: Is to take it from the same salvage car that you took the battery from. You can cut a short section of the harness and splice it in with your old car. Example wiring diagram available here: [https://github.com/dalathegreat/Nissan- ... umentation](https://github.com/dalathegreat/Nissan-Leaf-Battery-to-OBD2/tree/master/Documentation)
+2. The easiest option: Is to order a premade 22-36-connector from a company (Muxsan, EVs Enhanced for example)
+3. The DIY option: Is to order the Yazaki connector and re-pin your harness. Yazaki part number 7287-1065-30 for the 36-connector and the pins are 7116441708 . Purchase link for all (Aliexpress: https://nl.aliexpress.com/item/1005004180391674.html )
 
 ## Special notes about the 2011-2012 ZE0 LEAF
 The software on the oldest LEAF model is not that compatible with battery upgrades in general. As a whole it works, but there will be some annoyances related to instrumentation that requires more effort if you want it to perform 100% like factory. Now I'm speaking for my own (Dala's) experience, and the battery charge bars (the 12 one on the dashboard), will not really decrement like they should, and sometimes get incorrectly scaled when charge ends. It is possible to solve this with a VCM reflash, or by adding another CAN-bridge for the cluster. Depending on who you get the translation hardware from, they might have improved the situation with additional solutions for the ZE0. You can also ignore these cosmetic issues!
