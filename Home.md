@@ -43,7 +43,7 @@ If you are upgrading your 2011-2012 ZE0 LEAF, you will require a B24 22-36pin ad
 If you are upgrading your 2013+ AZE0/ZE1/e-NV200 vehicle, you will only require a CAN-bridge since the battery is mechanically plug'n'play.
 
 ## What is a CAN-bridge?
-A CAN-bridge (also known as CAN-gateway/translator) is translating the newer style battery communication into an older format the the older vehicle can understand. It is absolutely mandatory for safe operation and charging of the vehicle. 
+A CAN-bridge (also known as CAN-gateway/translator) is translating the newer style battery communication into an older format the older vehicle can understand. It is absolutely mandatory for safe operation and charging of the vehicle. 
 
 ### Getting the CAN-bridge
 This guide focuses on the 2-port since it is the easiest to source at the moment. Here is the purchase link:
