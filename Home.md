@@ -57,7 +57,7 @@ This section only applies if you have a 2011-2012 ZE0 LEAF. Nissan originally us
 
 1. The cheapest option: Is to take it from the same salvage car that you took the battery from. You can cut a short section of the harness and splice it in with your old car. Example wiring diagram available here: [https://github.com/dalathegreat/Nissan- ... umentation](https://github.com/dalathegreat/Nissan-Leaf-Battery-to-OBD2/tree/master/Documentation)
 2. The easiest option: Is to order a premade 22-36-connector from a company (Muxsan, EVs Enhanced for example)
-3. The DIY option: Is to order the Yazaki connector and re-pin your harness. Yazaki part number 7287-1065-30 for the 36-connector and the pins are 7116441708 . Purchase link for all (Aliexpress: https://nl.aliexpress.com/item/1005004180391674.html )
+3. The DIY option: Is to order the Yazaki connector and re-pin your harness. Yazaki part number 7287-1065-30 for the 36-connector and the pins are 7116441708 . Purchase link for all (Aliexpress: https://nl.aliexpress.com/item/1005004180391674.html ) There is even a pre-crimped and populated 36-pin battery side connector available here: https://www.aliexpress.com/item/1005005815234149.html
 
 ## Special notes about the 2011-2012 ZE0 LEAF
 
