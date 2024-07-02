@@ -94,3 +94,6 @@ Nissan itself is offering warranty replacements(and out of pocket) for LEAFs. He
 2013-2016 24kWh LEAFs can get 24kWh new replacement packs
 2016-2017 30kWh LEAFs can get 40kWh packs when getting a warranty pack!
 2018- No data yet
+
+## 2-port CAN bridge case
+The repository contains a 3d-printable case that you can print, incase you want something more protective than the included shrinkwrap. Massive thanks to Cyril Douteau for making it! https://github.com/dalathegreat/Nissan-LEAF-Battery-Upgrade/blob/12e4f4e9d65eedb7f534481268a39deea3e6ff4b/Software/CANBRIDGE-2port/3d-printed%20case/Improved-2-portCANbridgeCase.zip
