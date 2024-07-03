@@ -63,8 +63,6 @@ This section only applies if you have a 2011-2012 ZE0 LEAF. Nissan originally us
 
 The 2013+ batteries have an external high voltage heater port. On the ZE0 LEAF, this port wont be used. The port can be plugged with silicone, and for instance a 3d-printed blockoff: https://www.thingiverse.com/thing:6534111 (Credit to machining program at William M. Davies vocational school.  Lincoln, RI USA)
 
-The software on the oldest LEAF model is not that compatible with battery upgrades in general. As a whole it works, but there will be some annoyances related to instrumentation that requires more effort if you want it to perform 100% like factory. Now I'm speaking for my own (Dala's) experience, and the battery charge bars (the 12 one on the dashboard), will not really decrement like they should, and sometimes get incorrectly scaled when charge ends. It is possible to solve this with a VCM reflash, or by adding another CAN-bridge for the cluster. Depending on who you get the translation hardware from, they might have improved the situation with additional solutions for the ZE0. You can also ignore these cosmetic issues!
-
 ## Special notes about 62kWh pack
 If you are upgrading to the 62kWh pack from the 2019 e+ LEAF, you will require some additional hardware. The 62kWh pack is taller and has a slightly different mounting flange, so you will need spacers in order to bolt it down. This is not legal in some countries, since you are lowering ground clearance slightly (40mm). 
 
