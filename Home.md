@@ -46,7 +46,7 @@ If you are upgrading your 2013+ AZE0/ZE1/e-NV200 vehicle, you will only require 
 A CAN-bridge (also known as CAN-gateway/translator) is translating the newer style battery communication into an older format the older vehicle can understand. It is absolutely mandatory for safe operation and charging of the vehicle. 
 
 ### Getting the CAN-bridge
-This guide focuses on the 2-port since it is the easiest to source at the moment. Here is the purchase link:
+This guide focuses on the 2-port since it is the easiest to source at the moment. It also goes by the name "MB CAN Filter 18 in 1". Note that it has to be the BLUE PCB version. Here is the purchase link:
 
 |  Bridge version |  Purchase link |
 | :--------: | :---------: |
