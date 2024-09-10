@@ -1,6 +1,9 @@
 # Welcome to the Nissan-LEAF-Battery-Upgrade wiki!
 So you are looking to upgrade the battery in your LEAF? You've come to the right place for information. Take some time to familiarize with the content. Please also note that battery upgrades might not be legal in your country (Norway has strict upgrade rules for example), so it might be worthwhile to familiarize yourself with your local legislation.
 
+> [!IMPORTANT]
+> The info here applies to OEM Nissan battery packs. The software/guides do NOT support changing cells inside the battery pack (commonly known as Chinese CATL upgrade / bruteforce cellswap). If you have the latter, look elsewhere, the info here is not for you.
+
 ## Different LEAF variants?
 There are three major version changes between the LEAF models.
 
