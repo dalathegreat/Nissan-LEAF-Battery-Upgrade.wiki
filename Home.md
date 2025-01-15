@@ -55,6 +55,10 @@ This guide focuses on the 2-port since it is the easiest to source at the moment
 | :--------: | :---------: |
 | 2-port budget | [AliExpress "MB CAN Filter 18 in 1](https://www.aliexpress.com/item/1005003112723581.html?)   |
 
+### Can I install the bridge before upgrading?
+
+As soon as the CAN-bridge is mounted, it will assume a battery upgrade has taken place (that is what the battery-upgrade software does :sweat_smile: ), and it will start to modify CAN messages quite aggressively, and send more messages on the bus. Incase you did not perform an actual upgrade, you will experience many fault codes until you physically install the battery you intend to upgrade to. The car will drive and charge, but you might run into unintended behavior. Due to all this, it is recommended to only fit the can-bridge directly when you upgrade, or in the days beforehand.
+
 ## What is a B24 adapter?
 This section only applies if you have a 2011-2012 ZE0 LEAF. Nissan originally used a 22-pin connector on the battery for these vehicles, and starting from 2013+ they switched to using a 36-pin connector. The amount of pins are the same, it is only the physical connector that changed. If you are upgrading your ZE0 to the newer style, you have a few options on how to get the 36-pin plug.
 
