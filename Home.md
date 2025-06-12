@@ -53,7 +53,7 @@ This guide focuses on the 2-port since it is the easiest to source at the moment
 
 |  Bridge version |  Purchase link |
 | :--------: | :---------: |
-| 2-port budget | [AliExpress "MB CAN Filter 18 in 1](https://www.aliexpress.com/item/1005003112723581.html?)   |
+| 2-port budget | [AliExpress "MB CAN Filter 18 in 1](https://www.aliexpress.com/w/wholesale-MB-CAN-Filter-18-in-1.html?spm=a2g0o.home.search.0)   |
 
 ### Can I install the bridge before upgrading?
 
