@@ -102,3 +102,11 @@ Nissan itself is offering warranty replacements(and out of pocket) for LEAFs. He
 
 ## 2-port CAN bridge case
 The repository contains a 3d-printable case that you can print, incase you want something more protective than the included shrinkwrap. Massive thanks to Cyril Douteau for making it! [Download .zip file here](https://github.com/dalathegreat/Nissan-LEAF-Battery-Upgrade/blob/12e4f4e9d65eedb7f534481268a39deea3e6ff4b/Software/CANBRIDGE-2port/3d-printed%20case/Improved-2-portCANbridgeCase.zip)
+
+## Upgrading using ZE1 (Gen2) donor vehicle 
+Have you purchased a damaged ZE1 vehicle? What parts can you reuse?
+(this is suggested section with base information only) 
+1. Wheels 
+2. Battery inverter can be swapped from ZE1 to improve the performace [info here](https://github.com/dalathegreat/Nissan-LEAF-Inverter-Upgrade) 
+3. ?anything else ?
+
