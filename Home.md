@@ -105,7 +105,7 @@ The repository contains a 3d-printable case that you can print, incase you want 
 
 ## Upgrading battery from ZE1 (Gen2) donor vehicle - what else can be upgraded?
 Have you purchased a damaged Gen2/ZE1 vehicle? What other parts can you reuse to make your Gen1 better?
-
+>** Disclaimer: This is technical information - please always check local laws first !** 
 1. Wheels 
 2. Battery inverter can be swapped from ZE1 to improve the performace [info here](https://github.com/dalathegreat/Nissan-LEAF-Inverter-Upgrade) 
 3. ?anything else ?
