@@ -107,6 +107,6 @@ The repository contains a 3d-printable case that you can print, incase you want 
 Have you purchased a damaged Gen2/ZE1 vehicle? What other parts can you reuse to make your Gen1 better?
 >** Disclaimer: This is technical information - please always check local laws first !** 
 1. Wheels 
-2. Battery inverter can be swapped from ZE1 to improve the performace [info here](https://github.com/dalathegreat/Nissan-LEAF-Inverter-Upgrade) 
-3. ?anything else ?
-
+2. Seats - both front and rear seats are the same dimensions and connectors, check the buckles though as these might have changed between models.
+3. Battery inverter can be swapped from ZE1 to improve the performace [info here](https://github.com/dalathegreat/Nissan-LEAF-Inverter-Upgrade) 
+4. ?anything else ?
