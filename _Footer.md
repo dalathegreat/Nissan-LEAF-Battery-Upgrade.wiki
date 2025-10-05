@@ -1,0 +1,1 @@
+can use all the suspention parts from the Ze1 to AZEO i have done it sevaral times for example (motor bed , front shocks ,sway bar and sway bar link) all are same
