@@ -77,7 +77,7 @@ See this SketchUp drawing for how this spacer bars look like:
 
 https://app.sketchup.com/share/tc/europe/1mocXiNMAWw?stoken=F6mMTVvidXL21EsfHEuUZVm1hwnhZzstfkrnFYndStUPk_uZTWndR9jACOvDX1oW&source=web
 
-The little bar is put into the big one and provides means to bolt the battery to the spacer bar. The two remaining holes are used to bolt the bar to the vehicle using the original mounting points. One 80mm bolt is going all the way from the battery through the bar to the chassis. The other hole is using an original bolt mounting just the bar to the chassis.
+The little bar is put into the big one and provides means to bolt the battery to the spacer bar. The two remaining holes are used to bolt the bar to the vehicle using the original mounting points. One 80mm (M12 1.25) bolt is going all the way from the battery through the bar to the chassis. The other hole is using an original bolt mounting just the bar to the chassis.
 
 Other than spacers, the rear springs need to be changed out to either the e+ rear springs, or custom made springs can also be sourced via Muxsan. The splash shield undertray also needs to be changed to the e+ version. Part numbers listed below
 
